@@ -10,7 +10,7 @@ export const wedding = {
   bismillah: "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ",
   bismillahMeaning: "In the name of Allah, the Most Gracious and the Most Merciful",
   invitation:
-    "We cordially solicit the honour of your dua and esteemed presence with family on the auspicious occasion of the Nikkah ceremony.",
+    "With great joy and gratitude, we cordially seek the honour of your Duas and gracious presence, along with your family, on the blessed occasion of our Nikkah ceremony",
   venue: {
     name: "Bava Kasim Waliyullah Community Hall",
     lines: ["Kottar", "Nagercoil 629002"],
